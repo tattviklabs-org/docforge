@@ -2,7 +2,7 @@
 
 **Offline Document Intelligence for PDF Collections**
 
-DocForge automatically processes, classifies, renames, and organizes PDF document collections using local Vision-Language Models — completely offline, no cloud APIs, no data leaves your machine.
+DocForge automatically processes, classifies, renames, and organizes PDF document collections using local Vision-Language Models. It runs fully offline: no cloud APIs are called and no data leaves your machine.
 
 Drop a folder of messy PDFs, get clean descriptive filenames and organized folder structures.
 
@@ -23,15 +23,15 @@ Copy of Final_v2_FINAL.pdf                  →    btech_degree_certificate_univ
 
 ## Features
 
-- **VLM-Powered Naming** — Uses local Vision-Language Models (via [Ollama](https://ollama.ai)) to read each page and generate descriptive filenames
-- **Heuristic Fallback** — Fast regex + metadata extraction when VLM is unavailable or for quick processing
-- **OCR Support** — Tesseract integration for scanned/image-only PDFs
-- **Smart Organisation** — Automatically sorts files into folders by type, year, or domain
-- **Dry-Run Preview** — See all proposed changes before anything is modified
-- **Full Rollback** — Undo any rename/move operation by job ID
-- **Multi-Format Export** — Export processing results to Excel, JSON, CSV, or Markdown
-- **100% Offline** — Everything runs locally. Your documents never leave your machine
-- **Cross-Platform** — Works on Windows, macOS, and Linux
+- **VLM-Powered Naming**: Uses local Vision-Language Models (via [Ollama](https://ollama.ai)) to read each page and generate descriptive filenames
+- **Heuristic Fallback**: Fast regex + metadata extraction when VLM is unavailable or for quick processing
+- **OCR Support**: Tesseract integration for scanned/image-only PDFs
+- **Smart Organisation**: Automatically sorts files into folders by type, year, or domain
+- **Dry-Run Preview**: See all proposed changes before anything is modified
+- **Full Rollback**: Undo any rename/move operation by job ID
+- **Multi-Format Export**: Export processing results to Excel, JSON, CSV, or Markdown
+- **100% Offline**: Everything runs locally. Your documents never leave your machine
+- **Cross-Platform**: Works on Windows, macOS, and Linux
 
 ---
 
@@ -102,7 +102,7 @@ PDF File
 
 When Ollama is available, DocForge renders each PDF page as an image and sends it to a local Vision-Language Model with the prompt: *"Look at this document and generate a descriptive filename."*
 
-The VLM sees the page exactly as a human would — reading titles, logos, names, dates, stamps, and layout — and produces a clean, descriptive filename.
+The VLM sees the page exactly as a human would, reading titles, logos, names, dates, stamps, and layout, and produces a clean, descriptive filename.
 
 ### Heuristic Fallback
 
@@ -238,6 +238,7 @@ DocForge/
 │   ├── scanner.py        # Directory scanning and PDF discovery
 │   ├── storage/          # SQLite state database
 │   └── vlm/              # Ollama runtime, prompt engineering, response parsing
+├── docs/                 # Architecture description
 ├── tests/                # 110 pytest tests
 ├── scripts/              # Benchmark and test PDF generation utilities
 └── pyproject.toml
@@ -248,8 +249,8 @@ DocForge/
 ## Requirements
 
 - **Python** 3.10+
-- **Ollama** (optional, for VLM-powered naming) — [ollama.ai](https://ollama.ai)
-- **Tesseract** (optional, for OCR) — [tesseract-ocr](https://github.com/UB-Mannheim/tesseract/wiki)
+- **Ollama** (optional, for VLM-powered naming): [ollama.ai](https://ollama.ai)
+- **Tesseract** (optional, for OCR): [tesseract-ocr](https://github.com/UB-Mannheim/tesseract/wiki)
 
 ### Hardware Recommendations
 

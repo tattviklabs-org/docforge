@@ -44,3 +44,7 @@ htmlcov/
 # Personal documents — NEVER commit
 My Documents/
 My_Documents/
+
+# Local agent settings
+CLAUDE.local.md
+.claude/settings.local.json
