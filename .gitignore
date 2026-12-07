@@ -38,10 +38,7 @@ htmlcov/
 *.log
 .docforge/
 
-# Claude Code
-.claude/
-
-# Personal documents — NEVER commit
+# Personal documents, never commit
 My Documents/
 My_Documents/
 
